@@ -1,0 +1,1 @@
+![image](https://github.com/aliabodaraa/cockpit-image-customization-with-auth2-OIDC-keycloak/assets/81160285/cd55eeb9-f9f5-4cce-9aef-147074f741f9)
